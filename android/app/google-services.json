@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "232650838296",
+    "firebase_url": "https://curd-c362f-default-rtdb.firebaseio.com",
+    "project_id": "curd-c362f",
+    "storage_bucket": "curd-c362f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232650838296:android:73c1be499502ef5351ce6d",
+        "android_client_info": {
+          "package_name": "com.example.crud_example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDafjVA9wZb4LlXkMc02p3T5YBfCSUFGM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
